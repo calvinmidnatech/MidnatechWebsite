@@ -31,7 +31,7 @@ export default function Contact() {
           </div>
 
           <div className="lg:w-7/12">
-            <form action="https://formspree.io/f/mzznyjep" method="POST" className="bg-white p-8 md:p-12 shadow-2xl shadow-gray-200/50 rounded-sm">
+            <form action="https://formspree.io/f/xqpbaqdv" method="POST" className="bg-white p-8 md:p-12 shadow-2xl shadow-gray-200/50 rounded-sm">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
                 <label><span className={label}>{contact.firstName}</span>
                   <input type="text" name="firstName" autoComplete="given-name" required className={field} placeholder={contact.firstNameHint} /></label>
